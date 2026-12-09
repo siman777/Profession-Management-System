@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Profession Management System</title>
+	<link rel="stylesheet" href="style.css">
+	<script src="script.js" defer></script>
+	
+</head>
+
+<body>
+	<div class="form-container">
+		<h2>New Employees</h2>
+		<div class="form">
+			<form action="/">
+				<label for="name">Enter Name
+					<br>
+					<br>
+					<input type="text" name="name" id="name" placeholder="Enter Name" required>
+				</label>
+
+				<label for="profession">Enter profession
+					<br>
+					<br>
+					<input type="text" name="profession" id="profession" placeholder="Enter profession" required>
+				</label>
+
+				<label for="age">Enter Age
+					<br>
+					<br>
+					<input type="number" name="age" id="age" placeholder="Enter Age" required>
+				</label>
+			</form>
+		</div>
+		<button type="button" class="btn">Add User</button>
+		<div id="msg">
+			<p class="err-msg">Error :Please Make sure All the field before adding in an emplyee</p>
+		</div>
+		<div class="added-ele">
+			<h3>Added Employees</h3>
+		</div>
+	</div>
+
+	<div class="added-employee"></div>
+
+</body>
+
+</html>
